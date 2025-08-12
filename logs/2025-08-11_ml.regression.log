@@ -1,0 +1,5 @@
+[2025-08-11 10:40:27] - ml.regression - ERROR - Error in regression training: could not convert string to float: 'male'
+[2025-08-11 10:49:03] - ml.regression - ERROR - Error in regression training: OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'
+[2025-08-11 15:05:27] - ml.regression - ERROR - Error in regression training: The 'random_state' parameter of train_test_split must be an int in the range [0, 4294967295], an instance of 'numpy.random.mtrand.RandomState' or None. Got '42' instead.
+[2025-08-11 15:05:46] - ml.regression - ERROR - Error in regression training: The 'random_state' parameter of train_test_split must be an int in the range [0, 4294967295], an instance of 'numpy.random.mtrand.RandomState' or None. Got '42' instead.
+[2025-08-11 15:05:52] - ml.regression - ERROR - Error in regression training: The 'random_state' parameter of train_test_split must be an int in the range [0, 4294967295], an instance of 'numpy.random.mtrand.RandomState' or None. Got '42' instead.

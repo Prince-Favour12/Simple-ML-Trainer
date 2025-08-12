@@ -1,0 +1,11 @@
+{
+    "model_type": "lasso",
+    "test_size": 0.2,
+    "random_state": null,
+    "scaler_type": "standard",
+    "features": [
+        "age",
+        "gender",
+        "product"
+    ]
+}
